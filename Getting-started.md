@@ -110,11 +110,11 @@ Here is the Sailer command syntax:
 
 My command is:
 
-`sailer deploy git@github.com:Lelenaic/test-laravel.git --services=mariadb`
+`sailer deploy git@github.com:Lelenaic/test-laravel.git test2.example.net --services=mariadb`
 
 Or it could also be:
 
-`sailer d https://github.com/Lelenaic/test-laravel --services mariadb`
+`sailer d https://github.com/Lelenaic/test-laravel test2.example.net --services mariadb`
 
 Let's run it and wait a few seconds (replace the subdomain by your own).
 
