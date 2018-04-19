@@ -1,6 +1,6 @@
 # Get started with Sailer:
 
-All you need to use Sailer is a fresh server using Ubuntu (>=16.04) or Debian (>=8). You can not use OpenVZ or LXC container, because Sailer uses Docker.
+All you need to use Sailer is a fresh server using Ubuntu (>=16.04) or Debian (>=8). You can not use OpenVZ, LXC or Docker container, because Sailer uses Docker.
 
 You must use a empty server. Please do not use your personal computer or a server which has other utility.
 
