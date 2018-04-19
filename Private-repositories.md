@@ -21,3 +21,5 @@ Here is the screenshot resuming the login:
 ![Sailer login](https://s14.postimg.cc/yxajc6z29/Capture_d_e_cran_2018-04-19_a_11.42.27.png)
 
 Then you can deploy private repositories with Sailer. Sailer will detect by itself if credentials are needed or not.
+
+Please not that organizations are not supported at this time.
