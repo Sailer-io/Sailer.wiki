@@ -40,6 +40,10 @@ So my command is:
 
 `sailer d https://github.com/Lelenaic/test-sailer test.example.net`
 
+But it could also be:
+
+`sailer d git@github.com:Lelenaic/test-sailer.git test.example.net`
+
 Let's run it and wait a few seconds (replace the subdomain by your own).
 
 Then, open your browser and let's open http://test.example.net (your own subdomain in this case).
