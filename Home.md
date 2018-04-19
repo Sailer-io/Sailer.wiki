@@ -1,1 +1,4 @@
-Welcome to the Sailer wiki!
+# What is Sailer?
+
+Sailer is a software which helps you deploying your website securely and very fast.
+Just put a Dockerfile in your git repository and you can deploy it with sailer.
