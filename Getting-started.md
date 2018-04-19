@@ -118,6 +118,8 @@ Or it could also be:
 
 Let's run it and wait a few seconds (replace the subdomain by your own).
 
-Then, open your browser and let's browse to http://test.example.net (your own subdomain in this case).
+Then, open your browser and let's browse to http://test2.example.net (your own subdomain in this case).
 
 Congratulations, you did it! You can know deploy apps with databases.
+
+You can use the Laravel "Register" link (on the top right) and test the database.
