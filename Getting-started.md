@@ -19,3 +19,29 @@ Or if you want to use CURL:
 The installation takes about 1 minute if you have a good connection and SSD.
 
 When it's done, run `sailer -v`. If sailer returns its current version, you're good to go.
+
+## First deployment
+
+Let's start with the two demo deployments. First of all, you need to have a subdomain on the container public IP.
+
+Let's take example.net as my domain and 1.2.3.4 as my container public IP. On my DNS, I put a new A redirection of test.example.net and test2.example.net to 1.2.3.4.
+
+So `nslookup test.example.net` (or test2.example.net) gives me 1.2.3.4.
+
+You're ready to deploy your first container.
+
+The repository we'll use is https://github.com/Lelenaic/test-sailer
+
+The sailer deployment command syntax is:
+
+`sailer deploy|d <repoUrl> <domain>``
+
+So my command is:
+
+`sailer d https://github.com/Lelenaic/test-sailer test.example.net`
+
+Let's run it and wait a few seconds (replace the subdomain by your own).
+
+Then, open your browser and let's open http://test.example.net (your own subdomain in this case).
+
+Congratulations, you did it! Here is the Sailer hello world.
