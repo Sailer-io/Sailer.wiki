@@ -46,6 +46,6 @@ But it could also be:
 
 Let's run it and wait a few seconds (replace the subdomain by your own).
 
-Then, open your browser and let's open http://test.example.net (your own subdomain in this case).
+Then, open your browser and let's browse to http://test.example.net (your own subdomain in this case).
 
 Congratulations, you did it! Here is the Sailer hello world.
