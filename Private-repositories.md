@@ -22,4 +22,4 @@ Here is the screenshot resuming the login:
 
 Then you can deploy private repositories with Sailer. Sailer will detect by itself if credentials are needed or not.
 
-Please not that organizations are not supported at this time.
+Be aware that organizations are not supported at this time.
