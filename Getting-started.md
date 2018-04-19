@@ -34,7 +34,7 @@ The repository we'll use is https://github.com/Lelenaic/test-sailer
 
 The sailer deployment command syntax is:
 
-`sailer deploy|d <repoUrl> <domain>``
+`sailer deploy|d <repoUrl> <domain>`
 
 So my command is:
 
