@@ -123,3 +123,7 @@ Then, open your browser and let's browse to http://test2.example.net (your own s
 Congratulations, you did it! You can know deploy apps with databases.
 
 You can use the Laravel "Register" link (on the top right) and test the database.
+
+## Update
+
+Sailer uses the domain name to identify a deployment. So if you want to update a deployment, just run the exact same command as when you launched it. Don't forget the services option, otherwise, there will be none.
