@@ -20,7 +20,7 @@ The installation takes about 1 minute if you have a good connection and SSD.
 
 When it's done, run `sailer -v`. If sailer returns its current version, you're good to go.
 
-## First deployment
+## Sailer hello world
 
 Let's start with the two demo deployments. First of all, you need to have a subdomain on the container public IP.
 
@@ -49,3 +49,75 @@ Let's run it and wait a few seconds (replace the subdomain by your own).
 Then, open your browser and let's browse to http://test.example.net (your own subdomain in this case).
 
 Congratulations, you did it! Here is the Sailer hello world.
+
+## Services (hello world #2)
+
+### Introduction
+
+The hello world shows how to deploy simple website, but you probably wants to use databases.
+
+We call these container services. It can be MySQL, MariaDB at this time. But we'll add a few one to the collection (Postgre,  Mongo and more).
+
+A service is a running container with its own network where the main container (your website) is too.
+
+We use environment variables to let your container know information about the service.
+
+There is two variables:
+
+The first one is `YOURSERVICE_HOSTNAME`. So if my service is mysql, the variable name is: `MYSQL_HOSTNAME`.
+If I use Mariadb, the variable name is: `MARIADB_HOSTNAME`.
+
+In the container, you can run `echo $MYSQL_HOSTNAME` or any other service, to know the container hostname.
+
+You must use this variable in your website configuration. The database service hostname is random, so you must use this variable to know it.
+
+The second variable is `YOURSERVICE_ROOT_PASSWORD`. Databases all have a root user, here is the password!
+
+So the variable name may be 'MYSQL_ROOT_PASSWORD' or 'MARIADB_ROOT_PASSWORD' for example.
+
+Finally, the database name is always `sailer` (that's not a variable).
+
+### Start using services
+
+I'll deploy a blank Laravel application with a Mariadb database.
+
+Here is the config part about Mariadb:
+
+```
+DB_CONNECTION=mysql
+DB_HOST="${MARIADB_HOSTNAME}"
+DB_PORT=3306
+DB_DATABASE=sailer
+DB_USERNAME=root
+DB_PASSWORD="${MARIADB_ROOT_PASSWORD}"
+```
+
+Here is the repository: https://github.com/Lelenaic/test-laravel
+
+You may want to see the Dockerfile or the config file (.env.example).
+
+So let's deploy a new container on the second subdomain we made! (test2.example.net)
+
+For the example, I advise you to pul Docker images before deploying it, as it will be faster.
+
+`docker image pull mariadb`
+
+`docker image pull chialab/php:7.1`
+
+Here is the Sailer command syntax:
+
+`sailer deploy|d <repoUrl> <domain> [--services=service1,service2]`
+
+My command is:
+
+`sailer deploy git@github.com:Lelenaic/test-laravel.git --services=mariadb`
+
+Or it could also be:
+
+`sailer d https://github.com/Lelenaic/test-laravel --services mariadb`
+
+Let's run it and wait a few seconds (replace the subdomain by your own).
+
+Then, open your browser and let's browse to http://test.example.net (your own subdomain in this case).
+
+Congratulations, you did it! You can know deploy apps with databases.
